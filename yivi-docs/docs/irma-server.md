@@ -360,7 +360,7 @@ On most Linux systems, the `irma server` can be made into an automatically start
     [Install]
     WantedBy=multi-user.target
     ```
-    Modify the path to `irma` and [your configuration file (or flags or environmental variables)](#configuring) in `ExecStart` as needed, as well as `User` and `Group`.
+    Modify the path to `yivi` and [your configuration file (or flags or environmental variables)](#configuring) in `ExecStart` as needed, as well as `User` and `Group`.
 2.  Start the daemon and schedule it for automatic start on boot by running `systemctl start irmaserver.service && systemctl enable irmaserver.service`.
 
 See `systemctl status irmaserver.service` for the status of the daemon, and `journalctl -u irmaserver.service` for the console output of the IRMA server.
@@ -377,7 +377,7 @@ The server was designed with the following goals in mind.
 - Also available as [Go library](irma-server-lib.md) instead of standalone server
   - Bindings to other programming languages (Python, Ruby) are expected
 
-Being written in [Go](https://golang.org/), this server (in fact, the containing [`irma` binary](irma-cli.md)) additionally automatically has the following properties.
+Being written in [Go](https://golang.org/), this server (in fact, the containing [`yivi` binary](irma-cli.md)) additionally automatically has the following properties.
 - Simple to install (one binary, no dependencies, cross platform) and/or compile
 - [Reproducible builds](https://www.gnu.org/software/mes/manual/html_node/Reproducible-Builds.html)
 - [API documentation](https://pkg.go.dev/github.com/privacybydesign/irmago) (generated automatically from `master` branch)
@@ -385,4 +385,4 @@ Being written in [Go](https://golang.org/), this server (in fact, the containing
 Referring to Go packages (i.e. folders) under [`irmago`](https://github.com/privacybydesign/irmago), the server is structured as follows.
 * [`server/irmaserver`](irma-server-lib.md): Go library implementing the HTTP endpoints for the [IRMA protocol](irma-protocol.md) (in which the Yivi app is the client), and a Go API for requestors to manage sessons. ([Godoc API documentation](https://pkg.go.dev/github.com/privacybydesign/irmago/server/irmaserver))
 * `server/requestorserver`: Go library wrapping `server/irmaserver`, exposing the requestor API as a second HTTP endpoint set under `/session` URLs instead of as Go functions (next to `/irma` for the Yivi app endpoints). ([Godoc API documentation](https://pkg.go.dev/github.com/privacybydesign/irmago/server/requestorserver))
-* `irma`: executuable whose `server` commands wraps `server/requestorserver`.
+* `yivi/cli`: the `yivi` executable, whose `irma server` subcommand wraps `server/requestorserver`.
