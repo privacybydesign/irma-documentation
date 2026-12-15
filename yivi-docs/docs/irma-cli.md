@@ -9,7 +9,7 @@ import TabItem from '@theme/TabItem';
 
 * [`yivi irma server`](irma-server.md): an IRMA server daemon allowing you to perform IRMA sessions with [Yivi apps](yivi-app.md).
 * `yivi irma session`: Perform an IRMA disclosure, issuance or signature session, using the [builtin](irma-server-lib.md) IRMA server or a remote [`irma server`](irma-server.md)
-* [`yivi irma scheme`](schemes.md#updating-and-signing-schemes-with-irma): Manage IRMA schemes, supporting downloading, updating, verifying, and signing schemes, and IRMA key generation
+* [`yivi irma scheme`](schemes.md#updating-and-signing-schemes-with-yivi-irma): Manage IRMA schemes, supporting downloading, updating, verifying, and signing schemes, and IRMA key generation
 * `yivi irma request`: compose an IRMA session request
 * `yivi irma meta`: Parse an IRMA metadata attribute and print its contents
 
@@ -34,10 +34,10 @@ Perform IRMA sessions on the command line. By default, this starts a IRMA server
   </TabItem>
   <TabItem value="docker" label="Docker">
     ```shell
-    docker run -p 48680:48680 ghcr.io/privacybydesign/irma:latest session --url "http://$IP:48680" --disclose pbdf.nijmegen.personalData.fullname
-    docker run -p 48680:48680 ghcr.io/privacybydesign/irma:latest session --url "http://$IP:48680" --issue irma-demo.MijnOverheid.ageLower=yes,yes,yes,no
-    docker run -p 48680:48680 ghcr.io/privacybydesign/irma:latest session --url "http://$IP:48680" --noqr --request '{"type":"disclosing","content":[{"label":"BSN","attributes":["irma-demo.MijnOverheid.ageLower.over18"]}]}'
-    docker run ghcr.io/privacybydesign/irma:latest session --server "http://$IP:8088" --authmethod token --key mytoken --disclose irma-demo.MijnOverheid.ageLower.over18
+    docker run -p 48680:48680 ghcr.io/privacybydesign/yivi:latest irma session --url "http://$IP:48680" --disclose pbdf.nijmegen.personalData.fullname
+    docker run -p 48680:48680 ghcr.io/privacybydesign/yivi:latest irma session --url "http://$IP:48680" --issue irma-demo.MijnOverheid.ageLower=yes,yes,yes,no
+    docker run -p 48680:48680 ghcr.io/privacybydesign/yivi:latest irma session --url "http://$IP:48680" --noqr --request '{"type":"disclosing","content":[{"label":"BSN","attributes":["irma-demo.MijnOverheid.ageLower.over18"]}]}'
+    docker run ghcr.io/privacybydesign/yivi:latest irma session --server "http://$IP:8088" --authmethod token --key mytoken --disclose irma-demo.MijnOverheid.ageLower.over18
     ```
   </TabItem>
 </Tabs>

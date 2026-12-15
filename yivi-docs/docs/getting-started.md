@@ -62,7 +62,7 @@ You can install the `yivi` command line tool in the following three ways.
   </TabItem>
   <TabItem value="docker" label="Docker">
     ```shell
-    docker pull ghcr.io/privacybydesign/irma:latest
+    docker pull ghcr.io/privacybydesign/yivi:latest
     ```
   </TabItem>
 </Tabs>
@@ -79,7 +79,7 @@ After installing the `yivi` binary, start the server (with increased verbosity b
   <TabItem value="docker" label="Docker">
     ```shell
     IP=192.168.1.2 # Replace with your local IP address.
-    docker run -p 8088:8088 ghcr.io/privacybydesign/irma:latest server -v --url "http://$IP:port"
+    docker run -p 8088:8088 ghcr.io/privacybydesign/yivi:latest irma server -v --url "http://$IP:port"
     ```
   </TabItem>
 </Tabs>
@@ -104,7 +104,7 @@ you can perform a first IRMA session using your server on the command line as fo
   <TabItem value="docker" label="Docker">
     ```shell
     IP=192.168.1.2 # Replace with your local IP address.
-    docker run ghcr.io/privacybydesign/irma:latest session --server "http://$IP:8088" --disclose pbdf.pbdf.irmatube.type
+    docker run ghcr.io/privacybydesign/yivi:latest irma session --server "http://$IP:8088" --disclose pbdf.pbdf.irmatube.type
     ```
   </TabItem>
 </Tabs>
@@ -136,7 +136,7 @@ npm run build
   <TabItem value="docker" label="Docker">
     ```shell
     IP=192.168.1.2 # Replace with your local IP address.
-    docker run -v ~/yivi-frontend-packages:/yivi-frontend-packages -p 8088:8088 ghcr.io/privacybydesign/irma:latest server -v --url "http://$IP:port" --static-path /yivi-frontend-packages/examples/browser/yivi-frontend
+    docker run -v ~/yivi-frontend-packages:/yivi-frontend-packages -p 8088:8088 ghcr.io/privacybydesign/yivi:latest irma server -v --url "http://$IP:port" --static-path /yivi-frontend-packages/examples/browser/yivi-frontend
     ```
   </TabItem>
 </Tabs>
