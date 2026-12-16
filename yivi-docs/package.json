@@ -37,7 +37,9 @@
     "serialize-javascript": "^7.0.5",
     "tinypool": "^2.1.2",
     "uuid": "^11.1.1",
-    "websocket-driver": "^0.8.0"
+    "websocket-driver": "^0.8.0",
+    "css-what": "^8.1.0",
+    "katex": "^0.18.10"
   },
   "browserslist": {
     "production": [
