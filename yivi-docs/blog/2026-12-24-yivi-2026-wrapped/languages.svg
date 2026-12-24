@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 444" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="1" y="1" width="958" height="442" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="48" y="54" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" >Our top languages</text>
+<text x="48" y="80" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" >Share of merged pull requests by the main language of the repository</text>
+<text x="48" y="137" font-size="22" font-weight="800" fill="#4f46e5" text-anchor="start" >1</text>
+<text x="82" y="136" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start" >Go</text>
+<rect x="330" y="118" width="470.0" height="22" rx="4" fill="#4f46e5"/>
+<text x="810.0" y="135" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >37%  ·  864</text>
+<text x="48" y="185" font-size="22" font-weight="800" fill="#94a3b8" text-anchor="start" >2</text>
+<text x="82" y="184" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start" >TypeScript</text>
+<rect x="330" y="166" width="205.1" height="22" rx="4" fill="#4f46e5"/>
+<text x="545.0810185185185" y="183" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >16%  ·  377</text>
+<text x="48" y="233" font-size="22" font-weight="800" fill="#94a3b8" text-anchor="start" >3</text>
+<text x="82" y="232" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start" >Rust</text>
+<rect x="330" y="214" width="172.4" height="22" rx="4" fill="#4f46e5"/>
+<text x="512.4421296296296" y="231" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >14%  ·  317</text>
+<text x="48" y="281" font-size="22" font-weight="800" fill="#94a3b8" text-anchor="start" >4</text>
+<text x="82" y="280" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start" >Dart</text>
+<rect x="330" y="262" width="154.5" height="22" rx="4" fill="#4f46e5"/>
+<text x="494.49074074074076" y="279" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >12%  ·  284</text>
+<text x="48" y="329" font-size="22" font-weight="800" fill="#94a3b8" text-anchor="start" >5</text>
+<text x="82" y="328" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start" >JavaScript</text>
+<rect x="330" y="310" width="83.8" height="22" rx="4" fill="#4f46e5"/>
+<text x="423.77314814814815" y="327" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >7%  ·  154</text>
+<text x="48" y="377" font-size="22" font-weight="800" fill="#94a3b8" text-anchor="start" >6</text>
+<text x="82" y="376" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start" >Python</text>
+<rect x="330" y="358" width="63.1" height="22" rx="4" fill="#4f46e5"/>
+<text x="403.10185185185185" y="375" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >5%  ·  116</text>
+<text x="48" y="418" font-size="12" font-weight="400" fill="#64748b" text-anchor="start" >The remaining 9% is documentation (MDX) and smaller repositories.</text>
+</svg>
