@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 284" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="1" y="1" width="958" height="282" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="48" y="54" font-size="24" font-weight="700" fill="#0f172a" text-anchor="start" >Every Yivi app release of 2026</text>
+<text x="48" y="80" font-size="14" font-weight="400" fill="#64748b" text-anchor="start" >21 releases by month</text>
+<rect x="596" y="40" width="34" height="16" rx="8" fill="#4f46e5"/>
+<text x="638" y="53" font-size="13" font-weight="600" fill="#475569" text-anchor="start" >feature release</text>
+<rect x="760" y="40" width="34" height="16" rx="8" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="802" y="53" font-size="13" font-weight="600" fill="#475569" text-anchor="start" >patch release</text>
+<line x1="48" y1="236" x2="912" y2="236" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="84.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Jan</text>
+<rect x="53.0" y="194" width="62" height="28" rx="14" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="84.0" y="213" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" >7.13.0</text>
+<rect x="53.0" y="160" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="84.0" y="179" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >7.13.1</text>
+<text x="156.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Feb</text>
+<rect x="125.0" y="194" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="156.0" y="213" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >7.13.2</text>
+<text x="228.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Mar</text>
+<rect x="197.0" y="194" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="228.0" y="213" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >7.13.3</text>
+<text x="300.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Apr</text>
+<rect x="269.0" y="194" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="300.0" y="213" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >7.13.4</text>
+<rect x="269.0" y="160" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="300.0" y="179" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >7.13.5</text>
+<text x="372.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >May</text>
+<text x="444.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Jun</text>
+<rect x="413.0" y="194" width="62" height="28" rx="14" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="444.0" y="213" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" >8.0.0</text>
+<rect x="413.0" y="160" width="62" height="28" rx="14" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="444.0" y="179" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" >8.1.0</text>
+<text x="516.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Jul</text>
+<rect x="485.0" y="194" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="516.0" y="213" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >8.1.1</text>
+<rect x="485.0" y="160" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="516.0" y="179" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >8.1.2</text>
+<text x="588.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Aug</text>
+<rect x="557.0" y="194" width="62" height="28" rx="14" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="588.0" y="213" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" >8.2.0</text>
+<text x="660.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Sep</text>
+<rect x="629.0" y="194" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="660.0" y="213" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >8.2.1</text>
+<rect x="629.0" y="160" width="62" height="28" rx="14" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="660.0" y="179" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" >8.3.0</text>
+<text x="732.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Oct</text>
+<rect x="701.0" y="194" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="732.0" y="213" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >8.3.1</text>
+<rect x="701.0" y="160" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="732.0" y="179" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >8.3.2</text>
+<rect x="701.0" y="126" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="732.0" y="145" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >8.3.3</text>
+<text x="804.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Nov</text>
+<rect x="773.0" y="194" width="62" height="28" rx="14" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="804.0" y="213" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" >8.4.0</text>
+<rect x="773.0" y="160" width="62" height="28" rx="14" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="804.0" y="179" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" >8.5.0</text>
+<rect x="773.0" y="126" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="804.0" y="145" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >8.5.1</text>
+<text x="876.0" y="260" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" >Dec</text>
+<rect x="845.0" y="194" width="62" height="28" rx="14" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="876.0" y="213" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" >8.6.0</text>
+<rect x="845.0" y="160" width="62" height="28" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+<text x="876.0" y="179" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle" >8.6.1</text>
+</svg>
