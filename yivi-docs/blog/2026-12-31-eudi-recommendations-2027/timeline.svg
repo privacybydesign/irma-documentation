@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 452" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="1" y="1" width="958" height="450" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<text x="48" y="54" font-size="24" font-weight="700" fill="#0f172a">The deadlines, next to a passport issued in 2027</text>
+<text x="48" y="80" font-size="14" fill="#64748b">Status for creating new signatures, as published by NIST on 30 December 2026</text>
+
+<!-- year grid: 2026 at x=312, 49 px per year -->
+<line x1="312" y1="120" x2="312" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="361" y1="120" x2="361" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="410" y1="120" x2="410" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="459" y1="120" x2="459" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="508" y1="120" x2="508" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="557" y1="120" x2="557" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="606" y1="120" x2="606" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="655" y1="120" x2="655" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="704" y1="120" x2="704" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="753" y1="120" x2="753" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="802" y1="120" x2="802" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="851" y1="120" x2="851" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="900" y1="120" x2="900" y2="328" stroke="#e2e8f0" stroke-width="1"/>
+<g font-size="12" font-weight="600" fill="#475569" text-anchor="middle">
+<text x="336.5" y="112">2026</text><text x="385.5" y="112">2027</text><text x="434.5" y="112">2028</text><text x="483.5" y="112">2029</text>
+<text x="532.5" y="112">2030</text><text x="581.5" y="112">2031</text><text x="630.5" y="112">2032</text><text x="679.5" y="112">2033</text>
+<text x="728.5" y="112">2034</text><text x="777.5" y="112">2035</text><text x="826.5" y="112">2036</text><text x="875.5" y="112">2037</text>
+</g>
+
+<!-- row 1: P-256 / Ed25519 -->
+<text x="48" y="142" font-size="15" font-weight="700" fill="#0f172a">ECDSA P-256, Ed25519</text>
+<text x="48" y="159" font-size="12" fill="#64748b">ES256, the HAIP baseline</text>
+<rect x="312" y="130" width="97" height="28" rx="4" fill="#f5d48a"/>
+<text x="360.5" y="149" font-size="12" font-weight="700" fill="#5c3d00" text-anchor="middle">Deprecated</text>
+<rect x="411" y="130" width="489" height="28" rx="4" fill="#b3261e"/>
+<text x="655.5" y="149" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Disallowed after 31 December 2027</text>
+
+<!-- row 2: RSA / P-384 -->
+<text x="48" y="192" font-size="15" font-weight="700" fill="#0f172a">RSA, ECDSA P-384 and larger</text>
+<text x="48" y="209" font-size="12" fill="#64748b">Most certificates and passports</text>
+<rect x="312" y="180" width="146" height="28" rx="4" fill="#1c6b58"/>
+<text x="385" y="199" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Acceptable</text>
+<rect x="460" y="180" width="194" height="28" rx="4" fill="#f5d48a"/>
+<text x="557" y="199" font-size="12" font-weight="700" fill="#5c3d00" text-anchor="middle">Deprecated from 2029</text>
+<rect x="656" y="180" width="244" height="28" rx="4" fill="#b3261e"/>
+<text x="778" y="199" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Disallowed from 2033 (planned)</text>
+
+<!-- row 3: PQC -->
+<text x="48" y="242" font-size="15" font-weight="700" fill="#0f172a">ML-DSA, SLH-DSA</text>
+<text x="48" y="259" font-size="12" fill="#64748b">FIPS 204 and FIPS 205</text>
+<rect x="312" y="230" width="588" height="28" rx="4" fill="#1c6b58"/>
+<text x="606" y="249" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Acceptable</text>
+
+<!-- row 4: passport -->
+<text x="48" y="292" font-size="15" font-weight="700" fill="#0f172a">Passport issued January 2027</text>
+<text x="48" y="309" font-size="12" fill="#64748b">Signed with RSA or ECDSA</text>
+<rect x="361" y="280" width="490" height="28" rx="4" fill="#4f46e5"/>
+<text x="606" y="299" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Valid for ten years, until January 2037</text>
+
+<!-- milestones -->
+<text x="48" y="352" font-size="15" font-weight="700" fill="#0f172a">Other dates</text>
+<line x1="606" y1="328" x2="606" y2="352" stroke="#475569" stroke-width="1.5"/>
+<polygon points="606,345 613,352 606,359 599,352" fill="#0f172a"/>
+<text x="620" y="357" font-size="13" fill="#0f172a"><tspan font-weight="700">End 2031</tspan> <tspan>US: federal systems sign with PQC</tspan></text>
+<line x1="557" y1="328" x2="557" y2="378" stroke="#475569" stroke-width="1.5"/>
+<polygon points="557,371 564,378 557,385 550,378" fill="#0f172a"/>
+<text x="571" y="383" font-size="13" fill="#0f172a"><tspan font-weight="700">End 2030</tspan> <tspan>EU: critical infrastructure on PQC</tspan></text>
+<line x1="410" y1="328" x2="410" y2="404" stroke="#475569" stroke-width="1.5"/>
+<polygon points="410,397 417,404 410,411 403,404" fill="#0f172a"/>
+<text x="424" y="409" font-size="13" fill="#0f172a"><tspan font-weight="700">2028</tspan> <tspan>ICAO: issuers can start signing with PQC</tspan></text>
+<text x="48" y="434" font-size="11" fill="#64748b">Sources: NIST Cryptographic Algorithm Transitions, EU roadmap for PQC, Executive Order 14412, ISO/IEC JTC1 SC17 WG3 at ICAO TRIP 2026.</text>
+</svg>
